@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asal - Product Designer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav id="navbar">
+    <a href="index.html" class="logo">asal.design</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#about">about me</a></li>
+        <li><a href="#contact">contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero">
+    <h1 class="hero-text">
+        Hi! I'm Asal, a product designer creating gamified personal finance content
+    </h1>
+    <div class="chatbox-wrapper">
+        <img src="flyingmoney.png" alt="Flying money" class="hero-money">
+        <div class="chatbox">
+            <div class="chatbox-content">
+                <div class="typing-text">
+                    <span id="typed-text"></span><span class="cursor"></span>
+                </div>
+                <button class="chat-button" aria-label="Continue" onclick="document.getElementById('projects').scrollIntoView({behavior: 'smooth'})">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <img src="asalavatar.png" alt="Asal avatar" class="hero-avatar">
+    </div>
+</section>
+
+    <section class="projects-section" id="projects">
+        <h2 class="projects-title">Projects</h2>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <a href="case-study-profile-transactions.html" class="project-card" style="text-decoration: none;">
+                <div class="project-image">
+                    <img src="profile-transactions.png" alt="Profile Transactions" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'project-image-placeholder\'>Add your image:<br>profile-transactions.jpg</div>'">
+                </div>
+                <div class="project-info">
+                    <div class="project-icon">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+        <path d="M12 18h.01"/>
+        <path d="M9 9l3-3 3 3"/>
+        <path d="M12 6v8"/>
+    </svg>
+</div>
+                    <div class="project-details">
+                        <h3>Profile Transactions | FinTech</h3>
+                        <p>Mobile Application</p>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Project 2 -->
+            <!-- Project 2 - Goose Forward -->
+<a href="case-study-goose-forward.html" class="project-card" style="text-decoration: none;">
+    <div class="project-image">
+        <img src="goose_forward.png" alt="Goose Forward" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'project-image-placeholder\'>Add your image:<br>goose-forward.jpg</div>'">
+    </div>
+    <div class="project-info">
+<div class="project-icon">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5.5 7C4.1 7 3 8.1 3 9.5v5C3 15.9 4.1 17 5.5 17h3c.8 0 1.5-.4 2-1l1-1.5c.3-.3.7-.5 1-.5s.7.2 1 .5l1 1.5c.5.6 1.2 1 2 1h3c1.4 0 2.5-1.1 2.5-2.5v-5C21 8.1 19.9 7 18.5 7h-13z"/>
+    </svg>
+</div>
+        <div class="project-details">
+            <h3>Goose Forward</h3>
+            <p>Vision Pro / VisionOS</p>
+        </div>
+    </div>
+</a>
+
+ <!-- Project 3 - Home Depot Redesign -->
+<a href="case-study-home-depot.html" class="project-card" style="text-decoration: none;">
+    <div class="project-image">
+        <img src="home-depot-redesign.png" alt="Home Depot Redesign" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'project-image-placeholder\'>Add your image:<br>home-depot-redesign.jpg</div>'">
+    </div>
+    <div class="project-info">
+        <div class="project-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <path d="M8 21h8M12 17v4"/>
+            </svg>
+        </div>
+        <div class="project-details">
+            <h3>Home Depot Redesign</h3>
+            <p>Web application (Figma prototype)</p>
+        </div>
+    </div>
+</a>
+
+
+<!-- Project 4 - TD Youth -->
+<a href="case-study-td-youth.html" class="project-card" style="text-decoration: none;">
+    <div class="project-image">
+        <img src="td-youth.png" alt="TD Youth" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'project-image-placeholder\'>Add your image:<br>td-youth.jpg</div>'">
+    </div>
+    <div class="project-info">
+        <div class="project-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="2" width="14" height="20" rx="2"/>
+                <path d="M12 18h.01"/>
+            </svg>
+        </div>
+        <div class="project-details">
+            <h3>TD Youth</h3>
+            <p>Mobile application (Figma prototype)</p>
+        </div>
+    </div>
+</a>
+        </div>
+    </section>
+
+<section class="about-section" id="about">
+    <div class="about-content">
+        <!-- Testimonial Box -->
+        <div class="about-left-column">
+            <div class="about-box testimonial-box">
+                <div class="testimonial-content" id="testimonial-content">
+                    <div class="testimonial-text" id="testimonial-text"></div>
+                    <div class="testimonial-author">
+                        <h4 id="testimonial-name"></h4>
+                        <p id="testimonial-role"></p>
+                    </div>
+                </div>
+            </div>
+            <div class="cta-buttons">
+                <a href="resume.html" class="cta-button cta-primary">
+                    Check out my resume
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7 7h10v10"/>
+                        <path d="M7 17L17 7"/>
+                    </svg>
+                </a>
+                <a href="https://www.youtube.com/watch?v=crJiHYkN29Y" target="_blank" class="cta-button cta-secondary">
+                    YouTube
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M7 7h10v10"/>
+                        <path d="M7 17L17 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="about-right-column">
+            <!-- Work Culture Box -->
+            <div class="about-box work-culture-box">
+                <h3>Asal's work culture</h3>
+                <p>Think creativity while ground in reality.</p>
+                <p>Self-discipline and make data-driven decisions.</p>
+                <p>Prioritise people as much as products.</p>
+                <p>User obsession (in a good way) and am empathetic.</p>
+                <p>Courageous, honest and accountable.</p>
+            </div>
+
+            <!-- Outside Work Box -->
+            <div class="about-box outside-work-box">
+                <h3>Asal outside work</h3>
+                <p>I love dancing (and cats).</p>
+                <p>I make good food, if I follow the recipe.</p>
+                <p>I'm adventures and get lost in the wild every weekend.</p>
+                <p>Oh and I think of putting my gym membership on pause, once in a while.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+ <section class="contact-section" id="contact">
+        <div class="contact-title">
+            Let's<br>Get in<br>Touch
+        </div>
+        <div class="contact-form-wrapper">
+            <form class="contact-form" id="contactForm" action="https://formspree.io/f/meeeebvo" method="POST">
+    <div class="form-row">
+        <div class="form-group">
+            <input 
+                type="text" 
+                name="name"
+                id="name" 
+                class="form-input" 
+                placeholder="Name"
+                required
+            >
+            <label for="name" class="form-label">Name</label>
+        </div>
+        <div class="form-group">
+            <input 
+                type="email" 
+                name="email"
+                id="email" 
+                class="form-input" 
+                placeholder="Email address"
+                required
+            >
+            <label for="email" class="form-label">Email Address</label>
+        </div>
+    </div>
+    <div class="form-group">
+        <textarea 
+            name="message"
+            id="message" 
+            class="form-textarea" 
+            placeholder="Your message"
+            required
+        ></textarea>
+        <label for="message" class="form-label">Your message</label>
+    </div>
+    <button type="submit" class="submit-button" id="submitBtn">submit</button>
+</form>
+            <div class="contact-links">
+                Find me on <a href="https://www.linkedin.com/in/asal-soleimannezhad/" target="_blank">LinkedIn</a> or <a href="mailto:asal.soleiman@gmail.com">email me</a>
+            </div>
+        </div>
+    </section>
+
+  <footer class="footer-section">
+        <div class="footer-content">
+            <div class="footer-columns">
+                <div class="footer-column">
+                    <h3>Say hello</h3>
+                    <div class="footer-links">
+                        <a href="mailto:asal.soleiman@gmail.com" class="footer-link">asal.soleiman@gmail.com</a>
+                        <a href="https://www.linkedin.com/in/asal-soleimannezhad/" target="_blank" class="footer-link">LinkedIn</a>
+                        <a href="Index.html#contact" class="footer-link">Contact</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>About me</h3>
+                    <div class="footer-links">
+                        <a href="https://www.youtube.com/watch?v=crJiHYkN29Y" target="_blank" class="footer-link">YouTube</a>
+                        <a href="Index.html#projects" class="footer-link">My work</a>
+                        <a href="resume.html" class="footer-link">My resume</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-copyright">© asal.design 2026</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
